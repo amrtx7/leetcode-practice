@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/amrtx7/leetcode-practice/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/amrtx7/leetcode-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/amrtx7/leetcode-practice/tree/master/0090-subsets-ii) |
+| [0179-largest-number](https://github.com/amrtx7/leetcode-practice/tree/master/0179-largest-number) |
 | [0200-number-of-islands](https://github.com/amrtx7/leetcode-practice/tree/master/0200-number-of-islands) |
 | [0658-find-k-closest-elements](https://github.com/amrtx7/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0733-flood-fill](https://github.com/amrtx7/leetcode-practice/tree/master/0733-flood-fill) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/amrtx7/leetcode-practice/tree/master/0179-largest-number) |
 | [0658-find-k-closest-elements](https://github.com/amrtx7/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1256-rank-transform-of-an-array](https://github.com/amrtx7/leetcode-practice/tree/master/1256-rank-transform-of-an-array) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/amrtx7/leetcode-practice/tree/master/1486-find-the-distance-value-between-two-arrays) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/amrtx7/leetcode-practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/amrtx7/leetcode-practice/tree/master/0022-generate-parentheses) |
+| [0179-largest-number](https://github.com/amrtx7/leetcode-practice/tree/master/0179-largest-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/amrtx7/leetcode-practice/tree/master/0208-implement-trie-prefix-tree) |
 | [0257-binary-tree-paths](https://github.com/amrtx7/leetcode-practice/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/amrtx7/leetcode-practice/tree/master/0290-word-pattern) |
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/amrtx7/leetcode-practice/tree/master/0179-largest-number) |
 | [0680-valid-palindrome-ii](https://github.com/amrtx7/leetcode-practice/tree/master/0680-valid-palindrome-ii) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/amrtx7/leetcode-practice/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1304-longest-happy-string](https://github.com/amrtx7/leetcode-practice/tree/master/1304-longest-happy-string) |
